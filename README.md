@@ -1,39 +1,7 @@
-# 1) create & activate venv (optional)
-python -m venv .venv && source .venv/bin/activate
+# Run Jupyter Notebook using GPUs.
 
-# 2) install deps
-pip install -r requirements.txt
+kaggle workspace - https://www.kaggle.com/code/xlrzmago/finetuning-nb
+NOTE - models (ada-model i.e best-model, finetuned-model, output models etc.) are created, uploaded and saved in the kaggle workspace.
 
-# 3) run (defaults are your notebook values)
-2.1: 
-```
-python 2_1.py
-python 2_1_eval.py
-```
-
-2.2:
-```
-python q2_2_ptq_int8.py
-
-# custom
-python q2_2_ptq_int8.py \
---finetuned_ckpt ./finetuned/best-model \
---dataset_name ag_news --split test \
---max_length 256 --batch_size 8 \
---output_dir ./q2_2_out
-```
-
-2.3:
-```
-# 8-bit load (default)
-python q2_3_bnb_eval.py --finetuned_ckpt ./finetuned/best-model --load_in 8
-
-# 4-bit load
-python q2_3_bnb_eval.py --finetuned_ckpt ./finetuned/best-model --load_in 4
-
-# more controls
-python q2_3_bnb_eval.py \
-  --dataset_name ag_news --split test \
-  --batch_size 16 --max_length 256 \
-  --output_dir ./q2_3_out
-```
+best-model.zip (finetuned model used) - https://drive.google.com/file/d/1DjCBnSoU8FfS4AZbvS9P_ci1yxim2GCb/view?usp=sharing
+For output models please check kaggle workspace (models saved as .safetensor files) - /2.2_results, /2.3_results.
