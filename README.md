@@ -1,6 +1,6 @@
 # Run Jupyter Notebook using GPUs.
 
-kaggle workspace - https://www.kaggle.com/code/xlrzmago/finetuning-nb
+kaggle workspace - https://www.kaggle.com/code/xlrzmago/anlp-a2
 NOTE - models (ada-model i.e best-model, finetuned-model, output models etc.) are created, uploaded and saved in the kaggle workspace.
 
 best-model.zip (finetuned model used) - https://drive.google.com/file/d/1DjCBnSoU8FfS4AZbvS9P_ci1yxim2GCb/view?usp=sharing
