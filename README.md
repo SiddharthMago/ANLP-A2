@@ -3,5 +3,6 @@
 kaggle workspace - https://www.kaggle.com/code/xlrzmago/anlp-a2
 NOTE - models (ada-model i.e best-model, finetuned-model, output models etc.) are created, uploaded and saved in the kaggle workspace.
 
-best-model.zip (finetuned model used) - https://drive.google.com/file/d/1DjCBnSoU8FfS4AZbvS9P_ci1yxim2GCb/view?usp=sharing
-For output models please check kaggle workspace (models saved as .safetensor files) - /2.2_results, /2.3_results.
+models and outputs: https://1drv.ms/f/c/881b4f829e605d26/Em483GtD2UZIm9sRuYQgwt8BgOutOWTFnC8TINbLo2K-wA?e=G5iOKV
+
+For outputs not present in drive (non-model outputs) please check kaggle workspace - /2.2_results, /2.3_results.
